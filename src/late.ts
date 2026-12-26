@@ -3,4 +3,4 @@ setTimeout(() => {
   const panel = document.createElement("section");
   panel.innerHTML = "<h2>Opening hours</h2><p>The meadow is open in the morning.</p>";
   document.querySelector("main")!.append(panel);
-}, 2500);
+}, 3500);
